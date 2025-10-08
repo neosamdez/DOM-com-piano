@@ -1,0 +1,10 @@
+{
+  "name": "youtube-masterclass-dom",
+  "version": "1.0.0",
+  "description": "Keyboard (piano) demo - HTML/CSS/JS + audio files",
+  "scripts": {
+    "start": "npx http-server -p 8000"
+  },
+  "author": "",
+  "license": "MIT"
+}
